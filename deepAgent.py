@@ -63,7 +63,7 @@ async def main():
     agent = create_deep_agent(
          model=model,
          subagents=[search_sub_agent,weather_sub_agent],
-         system_prompt="""Delete works to relevant sub agent and synthesize them when they return.
+         system_prompt="""Delegate works to relevant sub agent and synthesize them when they return.
          Otherwise answer of your own.,
          """ 
     )
