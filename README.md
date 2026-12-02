@@ -96,7 +96,7 @@ async def main():
         },
         "open_meteo": {
             "transport": "streamable_http",
-            "url": os.environ["WEATHER_MCP_URL"],
+            "url": "https://open-meteo.caseyjhand.com/mcp",
         },
     })
 
