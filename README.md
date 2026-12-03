@@ -55,6 +55,12 @@ uv venv --python 3.13
 uv pip install deepagents langchain-openai langchain-mcp-adapters python-dotenv
 ```
 
+Alternative installation: from requirements.txt file: 
+
+```python
+uv pip install -r requirements.txt
+```
+
 Create a local `.env` file:
 
 ```dotenv
