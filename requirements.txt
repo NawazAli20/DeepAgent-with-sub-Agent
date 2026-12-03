@@ -1,0 +1,5 @@
+deepagents
+langchain
+langchain-groq
+langchain-mcp-adapters
+python-dotenv
